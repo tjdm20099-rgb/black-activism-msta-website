@@ -1,0 +1,575 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Imperial+Pro:ital,wght@0,300;0,400;0,600;1,400&family=IM+Fell+English:ital@0;1&display=swap');
+
+:root {
+    --bg: #f4ecd8;
+    --bg-2: #ece3cc;
+    --text: #2b2218;
+    --primary: #3e2b1f;
+    --accent: #7a3b2e;
+    --muted: #6b5c4b;
+    --line: #cbbfa4;
+    --ink: #1a100b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'IM Fell English', 'Georgia', 'Times New Roman', serif;
+    line-height: 1.85;
+    color: var(--text);
+    background:
+        repeating-linear-gradient(0deg, rgba(163,150,140,0.06) 0px, rgba(163,150,140,0.06) 1px, transparent 1px, transparent 26px),
+        linear-gradient(#f4ecd8, #f1e6d3);
+    background-attachment: fixed;
+    font-size: 1.05rem;
+}
+
+/* --- Header --- */
+.site-header {
+    background: linear-gradient(180deg, #2a1d13 0%, #3e2b1f 60%, #2a1d13 100%);
+    color: #f1e6d3;
+    border-bottom: 4px double var(--line);
+}
+
+.title {
+    font-family: 'Cinzel', 'Georgia', serif;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    color: #f1e6d3;
+    text-decoration: none;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #cbbfa4;
+    font-size: 0.95rem;
+}
+
+.primary-nav a {
+    color: #e6dbc5;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    border-bottom: 1px solid transparent;
+}
+
+.primary-nav a:hover,
+.primary-nav a:focus {
+    color: #f4d3a6;
+    border-bottom-color: #f4d3a6;
+}
+
+.primary-nav .cta {
+    background: var(--accent);
+    color: #f4ecd8;
+    padding: 0.35rem 0.8rem;
+    border-radius: 2px;
+    border: 1px solid #5a221a;
+}
+
+.search input {
+    background: #2a1d13;
+    color: #f1e6d3;
+    border: 1px solid #5a4d3f;
+    border-radius: 2px;
+    padding: 0.35rem 0.6rem;
+}
+
+.search .shortcut {
+    background: #2a1d13;
+    color: #cbbfa4;
+    border-color: #5a4d3f;
+}
+
+/* --- Hero --- */
+.hero {
+    position: relative;
+    padding: 6rem 0 5rem;
+    background:
+        linear-gradient(180deg, rgba(42,29,19,0.75), rgba(42,29,19,0.55)),
+        radial-gradient(circle at top left, rgba(122,59,46,0.45), transparent 55%),
+        repeating-linear-gradient(0deg, rgba(163,150,140,0.04) 0px, rgba(163,150,140,0.04) 1px, transparent 1px, transparent 22px),
+        linear-gradient(#f4ecd8, #f1e6d3);
+    border-bottom: 1px solid var(--line);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(62,43,31,0.85) 0%, rgba(62,43,31,0.55) 45%, rgba(62,43,31,0.15) 70%, transparent 100%);
+    pointer-events: none;
+}
+
+.hero::after {
+    content: "Noble Drew Ali · Moorish Science Temple of America";
+    position: absolute;
+    right: 1.6rem;
+    top: 1.2rem;
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(241,230,211,0.7);
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.6rem;
+    line-height: 1.3;
+    color: var(--ink);
+    max-width: 860px;
+    text-shadow: 1px 1px 0 rgba(255,255,255,0.4);
+}
+
+.hero .lead {
+    font-style: italic;
+    color: var(--muted);
+    max-width: 720px;
+}
+
+.actions .button {
+    background: var(--primary);
+    color: #f1e6d3;
+    text-decoration: none;
+    padding: 0.75rem 1.3rem;
+    border-radius: 2px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    border: 1px solid #1a100b;
+}
+
+.actions .button.secondary {
+    background: transparent;
+    color: var(--primary);
+    outline: 1px solid var(--primary);
+}
+
+/* --- Topic Cards --- */
+.topic-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1rem;
+    margin-top: 2.2rem;
+}
+
+.topic-card {
+    background: #fcf6e8;
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--accent);
+    padding: 1rem 1.1rem;
+    border-radius: 2px;
+    text-decoration: none;
+    color: var(--text);
+    transition: transform 0.2s ease;
+}
+
+.topic-card:hover {
+    transform: translateY(-2px);
+}
+
+.topic-icon {
+    color: var(--accent);
+    font-size: 1.6rem;
+}
+
+.topic-title {
+    display: block;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-top: 0.4rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.topic-desc {
+    display: block;
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin-top: 0.3rem;
+}
+
+/* --- Quote --- */
+.home-quote {
+    padding: 3.5rem 0;
+    background:
+        linear-gradient(90deg, #7a3b2e 0%, #5a221a 100%);
+    color: #f1e6d3;
+    text-align: center;
+    border-top: 2px solid #2a1008;
+    border-bottom: 2px solid #2a1008;
+}
+
+blockquote {
+    font-family: 'IM Fell English', 'Georgia', serif;
+    font-style: italic;
+    font-size: 1.5rem;
+    line-height: 1.6;
+    margin: 0;
+    letter-spacing: 0.04em;
+}
+
+blockquote cite {
+    display: block;
+    margin-top: 0.8rem;
+    font-size: 0.95rem;
+    font-style: normal;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+/* --- Sections --- */
+.section {
+    padding: 3.2rem 0;
+}
+
+.section.alt {
+    background:
+        linear-gradient(180deg, rgba(62,43,31,0.06), rgba(62,43,31,0.12)),
+        var(--bg-2);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.section h2 {
+    font-family: 'Cinzel', serif;
+    color: var(--primary);
+    font-size: 1.7rem;
+    margin-bottom: 1.1rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--line);
+    padding-bottom: 0.5rem;
+}
+
+.section h3 {
+    font-family: 'Cinzel', serif;
+    color: var(--accent);
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+}
+
+/* --- Timeline --- */
+.timeline {
+    border-left: 2px solid var(--accent);
+    padding-left: 1.2rem;
+    margin-top: 1.5rem;
+    margin-left: 0.4rem;
+}
+
+.timeline ol,
+.timeline .event {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.timeline li {
+    position: relative;
+    padding-left: 1rem;
+    margin-bottom: 0.8rem;
+}
+
+.timeline li::before {
+    content: '◆';
+    position: absolute;
+    left: -1.45rem;
+    top: 0.15rem;
+    color: var(--accent);
+    font-size: 0.7rem;
+}
+
+.timeline strong {
+    color: var(--primary);
+    font-family: 'Cinzel', serif;
+}
+
+/* --- Cards & Lists --- */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.card {
+    background: #fcf6e8;
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--accent);
+    padding: 1rem;
+    border-radius: 2px;
+}
+
+.grid-2 {
+    columns: 2;
+    column-gap: 1.8rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.2rem;
+    margin-top: 1.2rem;
+}
+
+.ref-list {
+    list-style: none;
+    padding: 0;
+}
+
+.ref-list li + li {
+    margin-top: 0.8rem;
+    border-top: 1px dashed var(--line);
+    padding-top: 0.7rem;
+}
+
+/* --- Page Headers --- */
+.page-hero {
+    padding: 2.6rem 0;
+    background:
+        linear-gradient(180deg, #3e2b1f 0%, #5a3e2d 60%, #3e2b1f 100%);
+    color: #f1e6d3;
+}
+
+.page-hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.2rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.page-hero .lead {
+    color: #e6dbc5;
+}
+
+.page-nav a {
+    color: #e6dbc5;
+    text-decoration: none;
+    border-bottom: 1px solid #7a5c45;
+}
+
+/* --- Forms --- */
+.form-box {
+    display: grid;
+    gap: 0.9rem;
+    max-width: 640px;
+}
+
+.form-box label {
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-size: 0.88rem;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    padding: 0.7rem 0.8rem;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    background: #fefcf5;
+    font-family: inherit;
+}
+
+.callout {
+    background: #fefcf5;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    padding: 1rem 1.2rem;
+    border-radius: 2px;
+    margin-top: 1.2rem;
+}
+
+/* --- Search overlay --- */
+.search-results {
+    position: fixed;
+    inset: 0;
+    background: rgba(26,16,11,0.65);
+    display: flex;
+    align-items: flex-start;
+    padding-top: 4rem;
+    backdrop-filter: blur(2px);
+}
+
+.search-results[hidden] {
+    display: none;
+}
+
+.results-panel {
+    background: #fefcf5;
+    width: 92%;
+    max-width: 720px;
+    margin-inline: auto;
+    border-radius: 2px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.55);
+    max-height: 70vh;
+    overflow: auto;
+    padding: 1.2rem;
+    border: 1px solid var(--line);
+}
+
+.results-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.results-header h3 {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+/* --- Footer --- */
+.site-footer {
+    background: #2a1d13;
+    color: #cbbfa4;
+    padding: 1.6rem 0;
+    border-top: 3px double var(--line);
+}
+
+.footer-nav a {
+    color: #e6dbc5;
+    text-decoration: none;
+    border-bottom: 1px dotted #5a4d3f;
+}
+
+.footer-nav a:hover {
+    color: #f4d3a6;
+}
+
+/* --- Utilities --- */
+.prose {
+    max-width: 780px;
+}
+
+.prose h1,
+.prose h2 {
+    font-family: 'Cinzel', serif;
+    color: var(--primary);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.inline-form {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    max-width: 720px;
+    margin-top: 1rem;
+}
+
+.inline-form input {
+    flex: 1 1 260px;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    background: #fefcf5;
+    font-family: inherit;
+}
+
+.newsletter {
+    background:
+        linear-gradient(180deg, rgba(62,43,31,0.85), rgba(42,29,19,0.95)),
+        url('https://www.transparenttextures.com/patterns/aged-paper.png');
+    color: #f1e6d3;
+    padding: 2.8rem 0;
+    border-top: 2px solid #5a3e2d;
+}
+
+.features .grid article h3 {
+    font-family: 'Cinzel', serif;
+    color: var(--primary);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+}
+
+.faq summary {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--primary);
+}
+
+.hint {
+    margin-top: 1rem;
+    color: var(--muted);
+}
+
+.account-form aside,
+.account-form .callout {
+    clear: both;
+}
+
+/* --- Accessibility --- */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* --- Responsive --- */
+@media (max-width: 720px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .grid-2 {
+        columns: 1;
+    }
+
+    .topic-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 721px) {
+    .menu-toggle {
+        display: none;
+    }
+
+    .primary-nav ul {
+        justify-content: flex-end;
+    }
+
+    .nav-actions {
+        justify-content: flex-end;
+    }
+
+    .logo {
+        display: block;
+        font-size: 2.1rem;
+        line-height: 1;
+        color: #f4d3a6;
+    }
+}
